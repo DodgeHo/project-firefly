@@ -1,6 +1,6 @@
 ---
 name: project-firefly
-description: Run Project Firefly once using spare AI allowance to find one overlooked, long-maintained public GitHub repository (prioritizing accessibility, minority languages, lost work, education, and public services), reproduce a real issue in isolation, verify a minimal fix or concrete diagnosis, and draft a contribution for explicit user approval.
+description: Run Project Firefly once using spare AI allowance to find one overlooked, long-maintained public GitHub repository (prioritizing accessibility, minority languages, lost work, education, public services, environment and ecology, humanitarian aid and disaster response, and digital inclusion and nonprofits), reproduce a real issue in isolation, verify a minimal fix or concrete diagnosis, and draft a contribution for explicit user approval.
 ---
 
 # Project Firefly
@@ -47,8 +47,11 @@ Prioritize real human need:
 - Minority-language tools and localization.
 - Data loss, backup corruption, and reliability bugs.
 - Education and public-service software.
+- Environment and conservation (environmental monitoring, climate and air-quality data, ecology and wildlife logging, sustainability and recycling tools).
+- Humanitarian aid and disaster response (crisis alerts, disaster relief, mutual aid, public health, and civic-tech tools).
+- Digital inclusion and equity (nonprofit and volunteer workflows, low-bandwidth or older-hardware usability, open learning equity, and mental-health support tools).
 
-Before selecting an issue, inspect the repository's license, contribution guide, AI contribution policy, recent human activity, issue discussions, assignees, open and closed pull requests, and cross-repository mirrors. Skip repositories that prohibit AI contributions, require signing a CLA or agreement you cannot sign, already have a competing PR or active owner, or depend on human labor.
+Before selecting an issue, inspect the repository's license, contribution guide, AI contribution policy, recent human activity, issue discussions, assignees, open and closed pull requests, and cross-repository mirrors. Skip repositories that are pure manifestos, political advocacy pages, or coursework without a real maintainable tool, as well as repositories that prohibit AI contributions, require signing a CLA or agreement you cannot sign, already have a competing PR or active owner, or depend on human labor.
 
 Select **one** concrete issue you can reproduce and verify independently.
 

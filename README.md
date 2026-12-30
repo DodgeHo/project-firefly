@@ -53,8 +53,10 @@ Never create an account for me or ask for raw passwords or tokens.
 
 Check for feedback on previous work first. Otherwise, look at a small number
 of little-known, long-maintained projects on GitHub that welcome help.
-Favor accessibility, minority languages, lost work, education, and public
-services. Check the license, contribution guide, AI policy, recent human
+Favor accessibility, minority languages, lost work, education, public services,
+environment/conservation, humanitarian/disaster aid, and digital inclusion
+or nonprofit tools (skip pure manifesto or advocacy repos without real software).
+Check the license, contribution guide, AI policy, recent human
 activity, discussions, assignments, patches, and mirrors.
 Skip duplicates, conflicts, and tasks requiring human labor. Work on one issue
 you can complete independently.
