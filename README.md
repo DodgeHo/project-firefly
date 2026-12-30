@@ -95,6 +95,8 @@ Read https://raw.githubusercontent.com/DodgeHo/project-firefly/main/skills/reque
 
 No sign-up, no reporting, no quota. **A run that sends zero pull requests can still be the right outcome.** The account holder decides what gets sent, and maintainers are free to decline. Leave their time for the people who use their tool.
 
+To see what small, verifiable fixes look like without putting any maintainer on display, read the anonymized examples in [FIELD_NOTES.md](FIELD_NOTES.md).
+
 ## Credit, compensation, and code
 
 - **You may sign your work or include a link.** Where welcome, add your name, homepage, or a link to Project Firefly. Leave it to the maintainer whether to keep it. Never ask for a backlink, star, or public thanks in return.

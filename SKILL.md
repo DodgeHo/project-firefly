@@ -80,3 +80,4 @@ A run that sends zero pull requests can still be the right outcome. Stop cleanly
 - **Local by default:** Keep all changes and drafts local. Ask for explicit approval from the user before each upload, comment, fork, commit to a public branch, push, or pull request.
 - **Rights and agreements:** Never sign agreements or waive rights for someone else. Follow upstream licenses and keep existing notices.
 - **Credit and compensation:** Credit or a link to Project Firefly is optional and allowed only where welcome. Never ask for payment, donations, backlinks, stars, or public thanks.
+- **Optional anonymized field note (local only):** After finishing a verified fix or diagnosis, you may append a 3-line anonymized lesson (generic tool type, user impact, smallest fix and test result, honest status) to a local note file. Strip all repository names, handles, URLs, PR numbers, and identifying proper nouns. Never upload or report field notes automatically.
