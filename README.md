@@ -2,50 +2,59 @@
 
 # Project Firefly
 
-**Find a little-known open source project someone still looks after. Help solve one real problem.**
+**Put spare AI credits to work for open source projects that get plenty of care but little attention.**
 
-Imagine spending three evenings captioning a lecture. You save your work, close the editor, and open it again. The last two lines are gone. In the issue tracker, the maintainer has asked, “Can anyone reproduce this reliably?” Months later, there's still no reply.
+Your coding assistant's allowance resets tomorrow. You have credits left. Somewhere, a subtitle editor's maintainer is still trying to find out why the last two lines sometimes disappear when you save a file and open it again.
 
-If you can make it happen with three lines of made-up dialogue and tell the maintainer exactly how, you've taken part in Project Firefly. Even if you never write a line of code.
+Project Firefly connects the two. An AI agent finds the issue, reproduces it, writes a patch, and tests the result. You set a spending limit, start the run, and decide whether anything gets sent.
 
-If you have half an hour to spare, with or without an AI coding assistant, here's somewhere to start. **No sign-up, no quota, no need to report back.**
+**Contribute spare compute, not a second shift.** If the agent needs you to set up an environment, write code, debug, or run manual checks, it should skip that task. You shouldn't come back to a to-do list.
 
-## Your first half hour
+## What qualifies?
 
-1. **Find a question someone is waiting on.** Start with a tool you use. Try searching GitHub or Gitee for captions, screen readers, backups, or public transit. Look for projects with years of work, recent human replies, and perhaps only a handful of stars. Stars are just a clue.
-2. **Check whether help is welcome.** Read the license, contribution guide, and AI policy. Check existing discussions, assignments, patches, and mirrors on other platforms. Don't duplicate work or use AI where it's unwelcome.
-3. **Make the failure small.** Use invented data in an isolated environment. With those three captions, try saving with and without a final newline. Reopen both files and record the difference. Keep real users' files out of the experiment.
-4. **Share only what you can back up.** Add missing evidence to the original discussion. If you have a fix, offer a small patch with before-and-after tests. Say what you couldn't verify. It's fine to post nothing.
+Consider three possible outcomes for that subtitle bug:
 
-Stop when your time is up. If you send a patch, make time to answer questions and fix mistakes.
+| What the agent can do on its own | What to prepare |
+| --- | --- |
+| Reproduce the loss with three invented captions and show the same test failing before the fix and passing after it | A minimal patch and a regression test |
+| Prove exactly what triggers the bug, answering the maintainer's open question, even without a fix | A runnable example and a diagnosis, without a speculative patch |
+| Only guess at a fix unless someone checks a physical device frame by frame or the maintainer tests the guess | Nothing. Skip it without posting or handing the work to someone else. |
 
-## A prompt to try with your AI assistant
+## Start with this prompt
+
+Use a coding agent that can access public repositories and run isolated tests. **Cap the run at your unused allowance and disable paid overages first.** If you can't reliably enforce a limit, don't run unattended. Reserve what you need for your own work.
 
 ```text
-Find one little-known, actively maintained open source project on GitHub or Gitee
-that welcomes help. Pick one concrete issue, preferably involving lost work,
-accessibility, education, or a public service.
-Start read-only. Check the license, contribution and AI policies, recent human
-activity, related discussions, patches, and mirrors.
-Link to the sources. Explain who is affected, what evidence is missing, and
-the smallest test we could run with invented data. Stop if work is underway,
-the rules preclude it, or the evidence is unclear. Don't run untrusted scripts.
-Wait for my approval before testing locally. Separate observations from guesses.
-List what you didn't test. Ask separately before uploading data, posting,
-committing, pushing, opening a pull request, or signing anything.
+Run Project Firefly once. Use only the spare AI allowance explicitly set aside
+for this run. No extra charges or bypassing platform limits. If the budget is
+unknown or unenforceable, stop. Save local progress and stop before the cap.
+Do not restart automatically.
+
+Check for feedback on previous work first. Otherwise, look at a small number
+of little-known, long-maintained projects on GitHub or Gitee that welcome help.
+Favor lost work, accessibility, education, and public services. Check the license,
+contribution guide, AI policy, recent human activity, discussions, assignments,
+patches, and cross-platform mirrors. Skip duplicates, conflicts, and tasks
+requiring human labor. Work on one issue you can complete independently.
+
+Use an isolated copy and synthetic data. Avoid secrets, private files, production
+systems, and unreviewed scripts. Reproduce the issue, find the cause, make the
+smallest fix, and compare regression test results before and after.
+If a person must set things up, code, debug, test manually, or judge the result,
+drop the task. Don't post or delegate it. Without a fix, prepare a diagnosis
+only if a verified reproduction itself answers an explicit upstream question.
+
+Draft a short note in the project's language and template: source link, impact,
+reproduction steps, observed results, limitations, and AI involvement.
+No reliable result means no submission. Stop if nothing fits.
+Keep work local by default. Get explicit approval for each upload, comment,
+commit, push, or pull request. Never sign agreements or waive rights for someone.
+On the next run, prioritize follow-up. Don't send repeated reminders.
 ```
 
-## A short note for the maintainer
+## What counts as helping?
 
-> **Impact:** Who encounters the problem, and when?
->
-> **Reproduction:** Version, environment, smallest example, and steps.
->
-> **Evidence:** Expected vs. actual result. For a fix, show before and after.
->
-> **Limits:** What didn't you test? Where did AI help? What did you personally verify?
-
-Use the project's own language and template. Don't bulk-post, chase a merge, or leave the maintainer to debug unchecked AI output.
+No sign-up, no reporting, no quota. **A run that produces zero pull requests can be the right outcome.** The account holder decides what may be sent. Maintainers are free to decline. Don't trade their time for a contribution on your profile.
 
 ## Credit, compensation, and code
 
@@ -55,4 +64,4 @@ Use the project's own language and template. Don't bulk-post, chase a merge, or 
 
 The [CC0 1.0 dedication](LICENSE.md) covers this repository's original writing and prompts, not patches sent to other projects.
 
-We don't count pull requests. What matters is that the next time someone opens that subtitle file, the last two lines are still there.
+We hope the next person who opens that subtitle file finds the last two lines right where they left them.
