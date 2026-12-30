@@ -1,0 +1,27 @@
+name: Triage help request
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  triage:
+    if: contains(github.event.issue.labels.*.name, 'help-request') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout triage script
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+
+      - name: Validate help request and update labels
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { runTriage } = require('./.github/scripts/triage-help-request.js');
+            await runTriage({ github, context, core });

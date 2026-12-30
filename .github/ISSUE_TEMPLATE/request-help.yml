@@ -1,0 +1,54 @@
+name: Request help from Project Firefly
+description: List a specific, automatically verifiable issue on an overlooked open-source project
+title: "[Help] "
+labels: ["help-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share one concrete, open issue from a public, non-commercial, overlooked open-source repository. Avoid coursework, commercial outsourcing, or vague feature wishlists.
+
+        Tip: You can ask your own coding AI to draft both the upstream issue and this listing using [skills/request-help/SKILL.md](https://github.com/DodgeHo/project-firefly/blob/main/skills/request-help/SKILL.md).
+
+        An automated check will verify the upstream link and label complete requests `ready-for-ai`. Helpers still inspect every request independently before starting work.
+
+  - type: input
+    id: issue_url
+    attributes:
+      label: Upstream GitHub Issue URL
+      description: Link to an open issue (not a pull request) in your public repository.
+      placeholder: https://github.com/owner/repo/issues/123
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who uses this tool and how does this issue affect them?
+      description: One to three short sentences on the real-world impact.
+      placeholder: "Example: A small braille converter drops certain punctuation marks after saving a file."
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: How can an automated test verify the fix using synthetic data?
+      description: Include the local test command if you have one. Do not paste real user data, secrets, tokens, or private paths.
+      placeholder: "Steps with synthetic input, expected vs actual output, and test command (e.g., pytest tests/test_export.py)."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Eligibility checks
+      options:
+        - label: Public open-source repository with an open upstream issue
+          required: true
+        - label: Reproducible and verifiable automatically with synthetic data (no physical hardware, private accounts, or manual judgment)
+          required: true
+        - label: AI-assisted fixes or diagnoses with honest AI disclosure are welcome, with no extra CLA to sign
+          required: true
+        - label: "Optional: I also added the project-firefly label to the upstream issue"
+          required: false

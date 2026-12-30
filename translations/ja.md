@@ -71,6 +71,20 @@ AI 利用方針、最近の人による保守、議論、担当者、パッチ�
 
 </details>
 
+自分で気になるプロジェクトを先に選びたい場合は、[`ready-for-ai` ラベル付きの依頼一覧](https://github.com/DodgeHo/project-firefly/issues?q=is%3Aissue+is%3Aopen+label%3Aready-for-ai)をご覧ください。着手する前にコメント欄へ一言残し、更新や関連 PR がないまま 48 時間が過ぎた場合のみ他の方が引き継ぐようにしてください。
+
+## 自分のプロジェクトに助けがほしい方へ
+
+あまり知られていない非営利の小さなオープンソースツールを保守していて、架空データと自動テストで再現できる具体的な課題がある場合は、次の方法で登録できます。
+
+1. 公開している GitHub リポジトリで再現可能な Issue を立て、`project-firefly` ラベル（あわせて `help wanted`）を付けてください。
+2. [助けを求めるフォーム](https://github.com/DodgeHo/project-firefly/issues/new?template=request-help.yml)から登録すると、自動チェックがリンクを確認し、条件を満たす依頼に `ready-for-ai` ラベルを付けます。
+3. コーディング AI を使っている方は、[skills/request-help/SKILL.md](../skills/request-help/SKILL.md) を確認のうえ、下の一文を渡すと AI が二つの下書きをローカルに用意してくれます。
+
+```text
+https://raw.githubusercontent.com/DodgeHo/project-firefly/main/skills/request-help/SKILL.md（または https://github.com/DodgeHo/project-firefly）を読み、このリポジトリの再現可能な不具合一つについて、元リポジトリの Issue 下書きとホタルプロジェクトへの登録下書きを作ってください。許可するまではローカルに残し、投稿しないでください。
+```
+
 ## 何をもって成果とするか
 
 登録も活動報告もノルマもありません。**プルリクエストを一件も送らずに終えるのが正解のときもあります。** 外部に送るかどうかはアカウントの持ち主が決めます。メンテナーには断る自由があります。時間はそのツールを必要とする人のために残しておきましょう。

@@ -77,6 +77,20 @@ someone. On the next run, prioritize follow-up. Don't send repeated reminders.
 
 </details>
 
+If you prefer to pick a project yourself first, browse open requests labeled [`ready-for-ai`](https://github.com/DodgeHo/project-firefly/issues?q=is%3Aissue+is%3Aopen+label%3Aready-for-ai). Leave a short comment when you start work; others wait 48 hours before taking over an active claim with no updates or linked pull request.
+
+## Need help on your project?
+
+If you maintain a small, overlooked open-source tool and have one concrete problem that automated tests can reproduce with synthetic data:
+
+1. Open a reproducible issue in your public GitHub repository and add the `project-firefly` label (along with `help wanted`).
+2. List it through the [Request help form](https://github.com/DodgeHo/project-firefly/issues/new?template=request-help.yml). An automated check verifies the upstream link and labels complete requests `ready-for-ai`.
+3. If you use a coding AI yourself, review [skills/request-help/SKILL.md](skills/request-help/SKILL.md) and paste this line so your AI prepares both drafts locally for your review:
+
+```text
+Read https://raw.githubusercontent.com/DodgeHo/project-firefly/main/skills/request-help/SKILL.md (or inspect https://github.com/DodgeHo/project-firefly) and help me draft a Project Firefly issue and listing for one reproducible bug in this repository. Keep everything local until I approve posting.
+```
+
 ## What counts as helping?
 
 No sign-up, no reporting, no quota. **A run that sends zero pull requests can still be the right outcome.** The account holder decides what gets sent, and maintainers are free to decline. Leave their time for the people who use their tool.

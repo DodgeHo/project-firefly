@@ -66,6 +66,20 @@
 
 </details>
 
+如果你想先自己挑一個打動你的專案，可以直接瀏覽公開的[待協助求助列表](https://github.com/DodgeHo/project-firefly/issues?q=is%3Aissue+is%3Aopen+label%3Aready-for-ai)。接手前在留言區留一句話；若 48 小時內沒有新進度也沒有關聯 PR，其他人可以接替。
+
+## 如果你是需要幫助的開發者
+
+如果你在維護一個少人關注、非商業的小開源工具，剛好有一個能用虛構資料和自動測試穩定重現的具體問題：
+
+1. 在你的公開 GitHub 儲存庫開一條可重現的 Issue，並加上 `project-firefly` 標籤（可同時保留 `help wanted`）。
+2. 透過[提交求助表單](https://github.com/DodgeHo/project-firefly/issues/new?template=request-help.yml)登記過來，自動檢查會核對上游連結並為完整條目加上 `ready-for-ai` 標籤。
+3. 如果你自己也在用 AI 程式設計助手，可以先瀏覽 [skills/request-help/SKILL.md](../skills/request-help/SKILL.md)，再貼上這句話，讓 AI 在本機幫你起草兩份內容供你審核：
+
+```text
+請先閱讀 https://raw.githubusercontent.com/DodgeHo/project-firefly/main/skills/request-help/SKILL.md（或查看 https://github.com/DodgeHo/project-firefly），幫我為目前儲存庫裡的一個可重現問題起草上游 Issue 和微光計畫求助草稿。未經我確認前先留在本機，不要直接發布。
+```
+
 ## 怎樣才算幫上忙？
 
 不用報名，不用打卡，也沒有提交數量目標。**一次執行沒有送出任何合併請求，完全可以是正確的結果。** 對外提交前，由帳號持有人決定是否授權，維護者有權不接受。把時間留給真正用得上工具的人。
