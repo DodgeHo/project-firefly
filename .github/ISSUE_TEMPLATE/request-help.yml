@@ -10,7 +10,7 @@ body:
 
         Tip: You can ask your own coding AI to draft both the upstream issue and this listing using [skills/request-help/SKILL.md](https://github.com/DodgeHo/project-firefly/blob/main/skills/request-help/SKILL.md).
 
-        An automated check will verify the upstream link and label complete requests `ready-for-ai`. Helpers still inspect every request independently before starting work.
+        The upstream repository must accept pull requests from outside contributors. The automated check verifies this setting and the issue link before applying `ready-for-ai`. Helpers still inspect each request independently.
 
   - type: input
     id: issue_url

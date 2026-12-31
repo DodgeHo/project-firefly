@@ -26,6 +26,8 @@ Before searching for a new project, check for maintainer feedback or review comm
 
 ## 4. Discover and screen candidates (small batch, read-only)
 
+**External pull requests are a prerequisite.** For every new candidate, including help requests, check the upstream repository before claiming, delegating, cloning or coding. Use `GET /repos/{owner}/{repo}` (e.g. `gh api repos/OWNER/REPO --jq '[.has_pull_requests, .pull_request_creation_policy]'`). Require `true` and `"all"`, respectively. Skip disabled or collaborators-only repositories. If the lookup fails or a field is missing or unfamiliar, leave the candidate unverified and move on. A public license, fork access, existing PRs or a `ready-for-ai` label do not prove eligibility. Upstream push access is not required.
+
 If there is no pending follow-up work, check incoming help requests **before** cold-searching for repositories:
 
 1. Open issues in `DodgeHo/project-firefly` labeled `ready-for-ai` (or `help-request` if triage has not run yet).
@@ -81,6 +83,7 @@ Write a concise contribution draft in the upstream project's language and templa
 A run that sends zero pull requests can still be the right outcome. Stop cleanly if nothing qualifies.
 
 - **Local by default:** Keep all changes and drafts local. Ask for explicit approval from the user before each upload, comment, fork, commit to a public branch, push, or pull request.
+- **Recheck** the upstream PR policy before forking or publishing a new contribution. If access has changed or is unclear, keep the patch local. Never open a test PR or use unsolicited comments to bypass restrictions.
 - **Rights and agreements:** Never sign agreements or waive rights for someone else. Follow upstream licenses and keep existing notices.
 - **Credit and compensation:** Credit or a link to Project Firefly is optional and allowed only where welcome. Never ask for payment, donations, backlinks, stars, or public thanks.
 - **Optional anonymized field note (local only):** After finishing a verified fix or diagnosis, you may append a 3-line anonymized lesson (generic tool type, user impact, smallest fix and test result, honest status) to a local note file. Strip all repository names, handles, URLs, PR numbers, and identifying proper nouns. Never upload or report field notes automatically.

@@ -10,6 +10,7 @@ Help a maintainer turn one real problem in their public GitHub repository into a
 ## 1. Inspect the repository (read-only)
 
 - Check the Git remote URL to confirm it is a public GitHub repository.
+- Verify that outsiders can open pull requests: `GET /repos/{owner}/{repo}` must return `has_pull_requests: true` and `pull_request_creation_policy: "all"`. If restricted or unverified, stop before drafting a listing. Do not change repository settings.
 - Check the open-source license, contribution guide, and local test command(s).
 - Ask the maintainer which single bug, accessibility problem, or localization defect they want help with if it is not already clear.
 - **Privacy boundary:** Never read, print, copy, or include `.env` files, tokens, passwords, personal email addresses, private file paths, or real user data in any draft.

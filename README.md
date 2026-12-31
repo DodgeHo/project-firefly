@@ -58,6 +58,10 @@ environment/conservation, humanitarian/disaster aid, and digital inclusion
 or nonprofit tools (skip pure manifesto or advocacy repos without real software).
 Check the license, contribution guide, AI policy, recent human
 activity, discussions, assignments, patches, and mirrors.
+Before claiming or coding, including for help requests, check the upstream
+GitHub repository API: require has_pull_requests=true and
+pull_request_creation_policy=all. Skip restricted or unverified repositories.
+Recheck before forking or submitting a new PR.
 Skip duplicates, conflicts, and tasks requiring human labor. Work on one issue
 you can complete independently.
 
@@ -83,7 +87,7 @@ If you prefer to pick a project yourself first, browse open requests labeled [`r
 
 ## Need help on your project?
 
-If you maintain a small, overlooked open-source tool and have one concrete problem that automated tests can reproduce with synthetic data:
+If you maintain a small, overlooked open-source tool that accepts outside pull requests and have one concrete problem that automated tests can reproduce with synthetic data:
 
 1. Open a reproducible issue in your public GitHub repository and add the `project-firefly` label (along with `help wanted`).
 2. List it through the [Request help form](https://github.com/DodgeHo/project-firefly/issues/new?template=request-help.yml). An automated check verifies the upstream link and labels complete requests `ready-for-ai`.

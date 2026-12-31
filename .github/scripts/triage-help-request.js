@@ -101,6 +101,13 @@ function evaluateTriage({ parsed, repoData, issueData, lookupError }) {
       if (repoData.fork) {
         blockers.push("Upstream repository is a fork. Link the active upstream repository if it accepts outside help.");
       }
+      if (repoData.has_pull_requests === false) {
+        blockers.push("Pull requests are disabled in the upstream repository.");
+      } else if (repoData.pull_request_creation_policy === "collaborators_only") {
+        blockers.push("Only collaborators can open pull requests in the upstream repository.");
+      } else if (repoData.has_pull_requests !== true || repoData.pull_request_creation_policy !== "all") {
+        blockers.push("Could not verify that the upstream repository accepts pull requests from outside contributors.");
+      }
     }
 
     if (!issueData) {
